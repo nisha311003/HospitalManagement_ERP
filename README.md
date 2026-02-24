@@ -9,6 +9,7 @@ The system manages hospital data such as Patients, Doctors, Departments, Appoint
 
 ## 📌 Project Structure
 
+```
 HospitalManagementERP
 │── src/main/java/com/lpu
 │ ├── entity
@@ -32,7 +33,7 @@ HospitalManagementERP
 │ └── persistence.xml
 │
 │── pom.xml
-
+```
 ---
 ## ⚙️ Technologies Used
 
